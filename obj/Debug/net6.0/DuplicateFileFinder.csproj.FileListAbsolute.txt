@@ -1,0 +1,14 @@
+C:\Users\Loq\Desktop\New folder (4)\bin\Debug\net6.0\DuplicateFileFinder.exe
+C:\Users\Loq\Desktop\New folder (4)\bin\Debug\net6.0\DuplicateFileFinder.deps.json
+C:\Users\Loq\Desktop\New folder (4)\bin\Debug\net6.0\DuplicateFileFinder.runtimeconfig.json
+C:\Users\Loq\Desktop\New folder (4)\bin\Debug\net6.0\DuplicateFileFinder.dll
+C:\Users\Loq\Desktop\New folder (4)\bin\Debug\net6.0\DuplicateFileFinder.pdb
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.AssemblyInfoInputs.cache
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.AssemblyInfo.cs
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.csproj.CoreCompileInputs.cache
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.dll
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\refint\DuplicateFileFinder.dll
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.pdb
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\DuplicateFileFinder.genruntimeconfig.cache
+C:\Users\Loq\Desktop\New folder (4)\obj\Debug\net6.0\ref\DuplicateFileFinder.dll
